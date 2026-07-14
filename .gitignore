@@ -1,0 +1,21 @@
+# Python compilado
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# IDEs (PyCharm y VS Code)
+.idea/
+.vscode/
+
+# Seguridad (¡Súper importante no subir las llaves privadas!)
+deploy/private_key.pem
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db

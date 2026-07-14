@@ -1,0 +1,100 @@
+[
+    {
+        "timestamp": "2026-07-13T20:42:03.241528",
+        "version": "1.0.0",
+        "tipo": "ZERO_DAY_CRASH",
+        "mensaje": "Divisi\u00f3n por cero inyectada en prueba de resiliencia.",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T21:07:16.396892",
+        "version": "1.0.0",
+        "tipo": "DEPLOYMENT_FAILURE",
+        "mensaje": "name 'hash_calculated' is not defined",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T21:12:59.466387",
+        "version": "1.0.0",
+        "tipo": "INTEGRITY_VIOLATION",
+        "mensaje": "El checksum SHA-256 no coincide.",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T21:21:04.855025",
+        "version": "1.0.0",
+        "tipo": "INTEGRITY_VIOLATION",
+        "mensaje": "El checksum SHA-256 no coincide.",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T21:25:43.549952",
+        "version": "1.0.0",
+        "tipo": "INTEGRITY_VIOLATION",
+        "mensaje": "El checksum SHA-256 no coincide.",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T21:45:07.199336",
+        "version": "1.0.0",
+        "tipo": "INTEGRITY_VIOLATION",
+        "mensaje": "El checksum SHA-256 no coincide.",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T21:56:07.511587",
+        "version": "1.0.0",
+        "tipo": "SIGNATURE_INVALID",
+        "mensaje": "Firma criptogr\u00e1fica RSA corrupta.",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T21:57:06.326935",
+        "version": "1.0.0",
+        "tipo": "SIGNATURE_INVALID",
+        "mensaje": "Firma criptogr\u00e1fica RSA corrupta.",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T22:22:55.457634",
+        "version": "1.0.0",
+        "tipo": "DEPLOYMENT_FAILURE",
+        "mensaje": "name 'hash_calculated' is not defined",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T22:24:28.025327",
+        "version": "1.0.0",
+        "tipo": "DEPLOYMENT_FAILURE",
+        "mensaje": "name 'hash_calculated' is not defined",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T22:32:20.286671",
+        "version": "1.0.0",
+        "tipo": "INTEGRITY_VIOLATION",
+        "mensaje": "El checksum SHA-256 no coincide.",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T22:47:10.780017",
+        "version": "1.0.0",
+        "tipo": "DEPLOYMENT_FAILURE",
+        "mensaje": "name 'hash_calculated' is not defined",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T22:49:13.830326",
+        "version": "1.0.0",
+        "tipo": "DEPLOYMENT_FAILURE",
+        "mensaje": "name 'hash_calculated' is not defined",
+        "estado_sistema": "CRITICAL_CRASH"
+    },
+    {
+        "timestamp": "2026-07-13T23:39:10.594112",
+        "version": "1.1.0",
+        "tipo": "ZERO_DAY_CRASH",
+        "mensaje": "Divisi\u00f3n por cero inyectada en prueba de resiliencia.",
+        "estado_sistema": "CRITICAL_CRASH"
+    }
+]
